@@ -8,6 +8,7 @@ url_startgg: https://www.start.gg/tournament/magic-pixel-weekly-179
 address: 659 N Somerset Terrace, Olathe, KS 66062, USA
 venue_name: Larry's Game Store
 venue_fee: 5
+participant_count: 15
 start_date: 2026-12-01T19:00:00.000-06:00
 end_date: 2026-12-01T23:59:00.000-06:00
 created_date: 2026-11-30T17:53:37.000-06:00
@@ -18,14 +19,15 @@ stream: Magic Pixel
 events:
   - name: 2XKO
     start_date: 2026-12-01T20:00:00.000-06:00
-    participant_count: 0
+    participant_count: 6
     url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-179/events/2xko/brackets/2470555/3549645
-    standings: []
-  - name: "Avatar Legends: The Fighting Game"
-    start_date: 2026-12-01T20:30:00.000-06:00
-    participant_count: 0
-    url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-179/events/avatar-legends/brackets/2470556/3549646
-    standings: []
+    standings:
+      - player: LambdaX
+        standing: 1
+      - player: httpriestess
+        standing: 2
+      - player: Pyralis
+        standing: 3
   - name: "Granblue Fantasy Versus: Rising"
     start_date: 2026-12-01T20:30:00.000-06:00
     participant_count: 0
@@ -43,9 +45,20 @@ events:
       - Prismatic Weapon Skins are banned for all characters
     url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-179/events/granblue-fantasy-versus-rising/brackets/2470554/3549644
     standings: []
+  - name: "Avatar Legends: The Fighting Game"
+    start_date: 2026-12-01T20:30:00.000-06:00
+    participant_count: 5
+    url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-179/events/avatar-legends/brackets/2470556/3549646
+    standings:
+      - player: httpriestess
+        standing: 1
+      - player: Kascade
+        standing: 2
+      - player: MagnetiCube
+        standing: 3
   - name: "Guilty Gear: Strive"
     start_date: 2026-12-01T21:00:00.000-06:00
-    participant_count: 0
+    participant_count: 8
     entry_fee: 5
     rules: >-
       Game will be played on **PS4**, entrants must provide their own compatible
@@ -57,11 +70,19 @@ events:
 
       The stage selected must be agreed upon by both players, or otherwise selected at random.
     url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-179/events/guilty-gear-strive/brackets/2470553/3549643
-    standings: []
+    standings:
+      - player: OoeyGooeyChewySnickers
+        prefix: TF
+        standing: 1
+      - player: Jembo
+        prefix: GER
+        standing: 2
+      - player: Gooba
+        standing: 3
 games:
   - 2XKO
-  - "Avatar Legends: The Fighting Game"
   - "Granblue Fantasy Versus: Rising"
+  - "Avatar Legends: The Fighting Game"
   - "Guilty Gear: Strive"
 
 ---
