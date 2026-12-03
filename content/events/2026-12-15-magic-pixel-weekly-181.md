@@ -81,7 +81,7 @@ games:
 
 ---
 
-The third Tuesday of the month means we have an absolutely packed lineup for y'all: **2XKO**, **ALTFG**, **SF6**, **GBVSR**, and **GGST** are all planned! See you out there!<!--more-->
+The third Tuesday of the month means we have an absolutely packed lineup for y'all: **2XKO**, **ALTFG**, **SF6**, and **GGST** are all planned! See you out there!<!--more-->
 
 As always, in addition to the brackets listed, casuals are welcome for any game all night if setups are available, so please bring your favorite game out! 
 
