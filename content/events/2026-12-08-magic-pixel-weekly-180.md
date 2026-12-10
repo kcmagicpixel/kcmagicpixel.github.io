@@ -8,7 +8,7 @@ url_startgg: https://www.start.gg/tournament/magic-pixel-weekly-180
 address: 659 N Somerset Terrace, Olathe, KS 66062, USA
 venue_name: Larry's Game Store
 venue_fee: 5
-participant_count: 13
+participant_count: 14
 start_date: 2026-12-08T19:00:00.000-06:00
 end_date: 2026-12-08T23:59:00.000-06:00
 created_date: 2026-11-30T18:24:11.000-06:00
@@ -22,13 +22,14 @@ events:
     participant_count: 6
     url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-180/events/marvel-tokon-fighting-souls/brackets/2470583/3549674
     standings:
+      - player: LambdaX
+        standing: 1
+      - player: GucciG0n
+        prefix: KCFGC
+        standing: 2
       - player: Solric
         prefix: American Reset
         standing: 3
-      - player: LambdaX
-        standing: 3
-      - player: ALaRAK
-        standing: 5
   - name: "Melty Blood: Type Lumina"
     start_date: 2026-12-08T20:00:00.000-06:00
     participant_count: 5
@@ -61,12 +62,13 @@ events:
       - Loser of prior game may switch character
     url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-180/events/tekken-8/brackets/2470581/3549672
     standings:
+      - player: GucciG0n
+        prefix: KCFGC
+        standing: 1
       - player: httpriestess
-        standing: 3
-      - player: Scrumby
-        standing: 5
+        standing: 2
       - player: toad_slayer
-        standing: 5
+        standing: 3
   - name: Under Night In-Birth II Sys:Celes
     start_date: 2026-12-08T21:00:00.000-06:00
     participant_count: 8
@@ -80,12 +82,13 @@ events:
       - Random stage select (players may opt for an agreed stage)
     url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-180/events/under-night-in-birth-ii-sys-celes/brackets/2470582/3549673
     standings:
-      - player: toad_slayer
-        standing: 5
       - player: Sheepy
-        standing: 7
-      - player: Diplomat
-        standing: 7
+        standing: 1
+      - player: SieghartSFLC
+        prefix: CC
+        standing: 2
+      - player: cavitae
+        standing: 3
 games:
   - "Marvel Tokon: Fighting Souls"
   - "Melty Blood: Type Lumina"
