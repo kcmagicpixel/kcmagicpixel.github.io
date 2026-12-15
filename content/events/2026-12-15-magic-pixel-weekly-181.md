@@ -8,6 +8,7 @@ url_startgg: https://www.start.gg/tournament/magic-pixel-weekly-181
 address: 659 N Somerset Terrace, Olathe, KS 66062, USA
 venue_name: Larry's Game Store
 venue_fee: 5
+participant_count: 1
 start_date: 2026-12-15T19:00:00.000-06:00
 end_date: 2026-12-15T23:59:00.000-06:00
 created_date: 2026-11-30T18:27:59.000-06:00
@@ -20,6 +21,20 @@ events:
     start_date: 2026-12-15T20:00:00.000-06:00
     participant_count: 0
     url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-181/events/2xko/brackets/2470593/3549685
+    standings: []
+  - name: Street Fighter 6
+    start_date: 2026-12-15T20:30:00.000-06:00
+    participant_count: 1
+    rules: >-
+      Game will be played on **PS5**, entrants must provide their own compatible
+      controller.  
+
+      Preliminaries are best of 3 (first to 2). Finals are best of 5 (first to 3).  
+
+      The winner of each game must keep the same character, the loser of that game may switch characters.  
+
+      The stage selected must be agreed upon by both players, or otherwise selected at random.
+    url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-181/events/street-fighter-6/brackets/2470591/3549683
     standings: []
   - name: "Avatar Legends: The Fighting Game"
     start_date: 2026-12-15T20:30:00.000-06:00
@@ -43,20 +58,6 @@ events:
       - Prismatic Weapon Skins are banned for all characters
     url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-181/events/granblue-fantasy-versus-rising/brackets/2470592/3549684
     standings: []
-  - name: Street Fighter 6
-    start_date: 2026-12-15T20:30:00.000-06:00
-    participant_count: 0
-    rules: >-
-      Game will be played on **PS5**, entrants must provide their own compatible
-      controller.  
-
-      Preliminaries are best of 3 (first to 2). Finals are best of 5 (first to 3).  
-
-      The winner of each game must keep the same character, the loser of that game may switch characters.  
-
-      The stage selected must be agreed upon by both players, or otherwise selected at random.
-    url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-181/events/street-fighter-6/brackets/2470591/3549683
-    standings: []
   - name: "Guilty Gear: Strive"
     start_date: 2026-12-15T21:00:00.000-06:00
     participant_count: 0
@@ -74,9 +75,9 @@ events:
     standings: []
 games:
   - 2XKO
+  - Street Fighter 6
   - "Avatar Legends: The Fighting Game"
   - "Granblue Fantasy Versus: Rising"
-  - Street Fighter 6
   - "Guilty Gear: Strive"
 
 ---
