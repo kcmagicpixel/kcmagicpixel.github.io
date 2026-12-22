@@ -8,7 +8,7 @@ url_startgg: https://www.start.gg/tournament/magic-pixel-weekly-182
 address: 659 N Somerset Terrace, Olathe, KS 66062, USA
 venue_name: Larry's Game Store
 venue_fee: 5
-participant_count: 1
+participant_count: 6
 start_date: 2026-12-22T19:00:00.000-06:00
 end_date: 2026-12-22T23:59:00.000-06:00
 created_date: 2026-11-30T18:32:26.000-06:00
@@ -17,14 +17,9 @@ series:
 rules: "All participants must agree to adhere to the FGCoC: https://fgcoc.com/"
 stream: Magic Pixel
 events:
-  - name: "Marvel Tokon: Fighting Souls"
-    start_date: 2026-12-22T20:00:00.000-06:00
-    participant_count: 0
-    url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-182/events/marvel-tokon-fighting-souls/brackets/2470604/3549696
-    standings: []
   - name: "Melty Blood: Type Lumina"
     start_date: 2026-12-22T20:00:00.000-06:00
-    participant_count: 0
+    participant_count: 4
     rules: |-
       - Default settings
       - 2/3 Rounds per Game
@@ -35,9 +30,14 @@ events:
       - Random stage select (players may opt for an agreed stage)
     url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-182/events/melty-blood-type-lumina/brackets/2470601/3549693
     standings: []
+  - name: "Marvel Tokon: Fighting Souls"
+    start_date: 2026-12-22T20:00:00.000-06:00
+    participant_count: 0
+    url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-182/events/marvel-tokon-fighting-souls/brackets/2470604/3549696
+    standings: []
   - name: TEKKEN 8
     start_date: 2026-12-22T20:30:00.000-06:00
-    participant_count: 1
+    participant_count: 3
     rules: |-
       - Tournament Mode Default Settings
       - 3/5 Rounds per Game
@@ -50,7 +50,7 @@ events:
     standings: []
   - name: Under Night In-Birth II Sys:Celes
     start_date: 2026-12-22T21:00:00.000-06:00
-    participant_count: 0
+    participant_count: 4
     rules: |-
       - Default settings
       - 2/3 Rounds per Game
@@ -62,8 +62,8 @@ events:
     url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-182/events/under-night-in-birth-ii-sys-celes/brackets/2470603/3549695
     standings: []
 games:
-  - "Marvel Tokon: Fighting Souls"
   - "Melty Blood: Type Lumina"
+  - "Marvel Tokon: Fighting Souls"
   - TEKKEN 8
   - Under Night In-Birth II Sys:Celes
 
