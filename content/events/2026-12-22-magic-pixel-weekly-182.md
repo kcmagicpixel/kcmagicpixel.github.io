@@ -8,7 +8,7 @@ url_startgg: https://www.start.gg/tournament/magic-pixel-weekly-182
 address: 659 N Somerset Terrace, Olathe, KS 66062, USA
 venue_name: Larry's Game Store
 venue_fee: 5
-participant_count: 6
+participant_count: 19
 start_date: 2026-12-22T19:00:00.000-06:00
 end_date: 2026-12-22T23:59:00.000-06:00
 created_date: 2026-11-30T18:32:26.000-06:00
@@ -19,7 +19,7 @@ stream: Magic Pixel
 events:
   - name: "Melty Blood: Type Lumina"
     start_date: 2026-12-22T20:00:00.000-06:00
-    participant_count: 4
+    participant_count: 10
     rules: |-
       - Default settings
       - 2/3 Rounds per Game
@@ -29,15 +29,27 @@ events:
       - Loser of prior game may switch character
       - Random stage select (players may opt for an agreed stage)
     url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-182/events/melty-blood-type-lumina/brackets/2470601/3549693
-    standings: []
+    standings:
+      - player: httpriestess
+        standing: 1
+      - player: cavitae
+        standing: 2
+      - player: qwrty
+        standing: 3
   - name: "Marvel Tokon: Fighting Souls"
     start_date: 2026-12-22T20:00:00.000-06:00
-    participant_count: 0
+    participant_count: 6
     url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-182/events/marvel-tokon-fighting-souls/brackets/2470604/3549696
-    standings: []
+    standings:
+      - player: LambdaX
+        standing: 1
+      - player: Scrumby
+        standing: 2
+      - player: httpriestess
+        standing: 3
   - name: TEKKEN 8
     start_date: 2026-12-22T20:30:00.000-06:00
-    participant_count: 3
+    participant_count: 8
     rules: |-
       - Tournament Mode Default Settings
       - 3/5 Rounds per Game
@@ -47,10 +59,30 @@ events:
       - Winner of prior game must keep same character
       - Loser of prior game may switch character
     url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-182/events/tekken-8/brackets/2470602/3549694
-    standings: []
+    standings:
+      - player: Dolly Parton (RIP)
+        prefix: Mob$
+        standing: 1
+      - player: TheHoodKnight
+        prefix: BC
+        standing: 2
+      - player: GucciG0n
+        prefix: KCFGC
+        standing: 3
+  - name: "Bloody Roar: Primal Fury"
+    start_date: 2026-12-22T21:00:00.000-06:00
+    participant_count: 10
+    url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-182/events/bloody-roar-primal-fury/brackets/2487479/3572730
+    standings:
+      - player: Scrumby
+        standing: 1
+      - player: Diplomat
+        standing: 2
+      - player: LambdaX
+        standing: 3
   - name: Under Night In-Birth II Sys:Celes
     start_date: 2026-12-22T21:00:00.000-06:00
-    participant_count: 4
+    participant_count: 9
     rules: |-
       - Default settings
       - 2/3 Rounds per Game
@@ -60,11 +92,18 @@ events:
       - Loser of prior game may switch character
       - Random stage select (players may opt for an agreed stage)
     url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-182/events/under-night-in-birth-ii-sys-celes/brackets/2470603/3549695
-    standings: []
+    standings:
+      - player: Sheepy
+        standing: 1
+      - player: golbat
+        standing: 2
+      - player: cavitae
+        standing: 3
 games:
   - "Melty Blood: Type Lumina"
   - "Marvel Tokon: Fighting Souls"
   - TEKKEN 8
+  - "Bloody Roar: Primal Fury"
   - Under Night In-Birth II Sys:Celes
 
 ---
