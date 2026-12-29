@@ -8,6 +8,7 @@ url_startgg: https://www.start.gg/tournament/magic-pixel-weekly-183
 address: 659 N Somerset Terrace, Olathe, KS 66062, USA
 venue_name: Larry's Game Store
 venue_fee: 5
+participant_count: 5
 start_date: 2026-12-29T19:00:00.000-06:00
 end_date: 2026-12-29T23:59:00.000-06:00
 created_date: 2026-11-30T18:36:13.000-06:00
@@ -15,7 +16,26 @@ series:
   - Magic Pixel Weekly
 rules: "All participants must agree to adhere to the FGCoC: https://fgcoc.com/"
 stream: Magic Pixel
-games: []
+events:
+  - name: Chess
+    start_date: 2026-12-29T19:00:00.000-06:00
+    participant_count: 1
+    url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-183/events/chess/brackets/2470613/3549707
+    standings: []
+  - name: Persona 4 Arena Ultimax
+    start_date: 2026-12-29T20:30:00.000-06:00
+    participant_count: 3
+    url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-183/events/persona-4-arena-ultimax/brackets/2490748/3577246
+    standings: []
+  - name: Virtua Fighter 5 R.E.V.O. World Stage
+    start_date: 2026-12-29T21:00:00.000-06:00
+    participant_count: 1
+    url_bracket: https://www.start.gg/tournament/magic-pixel-weekly-183/events/virtua-fighter-5-r-e-vo/brackets/2490749/3577247
+    standings: []
+games:
+  - Chess
+  - Persona 4 Arena Ultimax
+  - Virtua Fighter 5 R.E.V.O. World Stage
 
 ---
 
